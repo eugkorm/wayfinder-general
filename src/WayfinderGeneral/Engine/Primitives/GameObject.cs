@@ -29,22 +29,4 @@ public abstract class GameObject()
     Height = height;
     Position = position;
   }
-
-  public float VelocityX
-  {
-    get => Velocity.X;
-    set
-    {
-      Velocity.X = value;
-    }
-  }
-
-  public float VelocityY
-  {
-    get => Velocity.Y;
-    set
-    {
-      Velocity.Y = value;
-    }
-  }
 }
